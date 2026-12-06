@@ -3,10 +3,10 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import Image from 'next/image';
-import { Eye, Target, Users, FileText, Compass, ShieldCheck, Lock, ChevronLeft, ChevronRight, Leaf, TrendingUp } from 'lucide-react';
+import { Eye, Target, Users, FileText, Compass, ShieldCheck, Lock, ChevronLeft, ChevronRight, Leaf, TrendingUp, Rocket, Lightbulb } from 'lucide-react';
 
 const HERO_CONTENT = {
-  title: "Delivering the Groundwork\nthat Powers Growth.",
+  title: "We Deliver the Groundwork\nthat Powers Your Growth",
   backgroundImage: "/about_us/AboutUsHero.png",
 };
 
@@ -88,10 +88,10 @@ export default function AboutUsPage() {
             className="font-poppins text-white text-3xl xs:text-4xl md:text-5xl lg:text-6xl font-bold tracking-[0.05em] leading-[1.25] max-w-5xl space-y-2 md:space-y-3"
           >
             <motion.span variants={itemVariants} className="block font-tibere">
-              Delivering the Groundwork
+              We Deliver the Groundwork
             </motion.span>
             <motion.span variants={itemVariants} className="block font-tibere">
-              that <span className="text-brand-gold">Powers Growth</span>
+              that <span className="text-brand-gold">Powers Your Growth</span>
             </motion.span>
           </motion.div>
         </div>
@@ -436,9 +436,9 @@ function CoreValuesSection() {
     {
       id: 'val1',
       num: '1',
-      title: 'Clarity in Every Deal',
-      description: 'We ensure complete visibility across every stage, titles, processes, and transactions, eliminating ambiguity and building client confidence.',
-      icon: Eye,
+      title: 'Entrepreneurship with a Purpose',
+      description: 'We pursue bold opportunities with long-term vision, creating meaningful infrastructure value that uplifts businesses and communities alike.',
+      icon: Rocket,
     },
     {
       id: 'val2',
@@ -450,9 +450,9 @@ function CoreValuesSection() {
     {
       id: 'val3',
       num: '3',
-      title: 'Regulatory Expertise with Responsibility',
-      description: 'We navigate complex statutory frameworks with precision and accountability, ensuring every approval is secured the right way.',
-      icon: ShieldCheck,
+      title: 'Innovation and Execution',
+      description: 'We pair forward-thinking strategies and smart processes with disciplined on-ground execution to deliver reliable, high-impact outcomes.',
+      icon: Lightbulb,
     },
     {
       id: 'val4',
@@ -464,10 +464,9 @@ function CoreValuesSection() {
     {
       id: 'val5',
       num: '5',
-      title: 'Reserved Placeholder',
-      description: 'Keep a fifth DNA node visible as a future placeholder for an upcoming core value.',
-      icon: Lock,
-      isPlaceholder: true,
+      title: 'Care for Environment and Society',
+      description: 'We prioritize responsible land stewardship, environmental sustainability, and ethical practices that create lasting positive impact for society.',
+      icon: Leaf,
     },
     {
       id: 'val6',
@@ -654,7 +653,7 @@ function CoreValuesSection() {
         <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 md:gap-12 lg:gap-16 w-full max-w-7xl mx-auto px-6 md:px-12 mb-8 lg:mb-12">
           <div className="shrink-0">
             <h2 className="font-tibere text-brand-navy text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-[0.95] tracking-tight uppercase whitespace-nowrap">
-              OUR CORE <span className="text-[#BFA052] italic">VALUES</span>
+              OUR CORE <span className="text-[#BFA052]">VALUES</span>
             </h2>
           </div>
           <div className="relative flex items-center self-stretch">
@@ -678,7 +677,7 @@ function CoreValuesSection() {
       <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 md:gap-12 lg:gap-16 w-full max-w-7xl mx-auto px-6 md:px-12 mb-8 lg:mb-12">
         <div className="shrink-0">
           <h2 className="font-tibere text-brand-navy text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-[0.95] tracking-tight uppercase whitespace-nowrap">
-            OUR CORE <span className="text-[#BFA052] italic">VALUES</span>
+            OUR CORE <span className="text-[#BFA052]">VALUES</span>
           </h2>
         </div>
         <div className="relative flex items-center self-stretch">
@@ -1160,8 +1159,8 @@ function EsgInnovationSection() {
     },
     {
       id: 5,
-      title: "Zero-Tolerance Compliance",
-      shortTitle: "ZERO-TOLERANCE\nCOMPLIANCE",
+      title: "Zero Tolerance Governance",
+      shortTitle: "ZERO TOLERANCE\nGOVERNANCE",
       subtext: "Highest legal and regulatory standards.",
       description: "There are no shortcuts here. Every project we touch is held to the highest legal and regulatory standards because your reputation and ours depend on doing this exactly right.",
       Icon: ShieldCheck,
@@ -1194,8 +1193,8 @@ function EsgInnovationSection() {
     return (
       <section className="relative w-full py-12 md:py-16 bg-transparent border-t border-brand-gold/10 select-none">
         <div className="w-full max-w-7xl mx-auto px-6 md:px-12 mb-10 lg:mb-14 text-left">
-          <h2 className="font-tibere text-brand-navy text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-[0.95] tracking-tight uppercase whitespace-nowrap mb-6 sm:mb-8">
-            ESG AND <span className="text-[#BFA052] italic">INNOVATION</span>
+          <h2 className="font-tibere text-brand-navy text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-[1.05] tracking-tight uppercase mb-6 sm:mb-8">
+            ENVIRONMENT SOCIAL <span className="text-[#BFA052]">GOVERNANCE</span>
           </h2>
           <div className="relative pl-6 md:pl-8 border-l-[3.5px] border-[#0C2C4D]">
             <div className="font-poppins text-slate-700 text-base sm:text-lg md:text-xl lg:text-[21px] font-medium leading-[1.75] max-w-6xl space-y-3">
@@ -1220,8 +1219,8 @@ function EsgInnovationSection() {
         style={{ background: 'radial-gradient(circle, #BFA052 0%, transparent 70%)', transform: 'translate(30%, -30%)' }} />
 
       <div className="w-full max-w-7xl mx-auto px-6 md:px-12 mb-10 lg:mb-14 text-left">
-        <h2 className="font-tibere text-brand-navy text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-[0.95] tracking-tight uppercase whitespace-nowrap mb-6 sm:mb-8">
-          ESG AND <span className="text-[#BFA052] italic">INNOVATION</span>
+        <h2 className="font-tibere text-brand-navy text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-[1.05] tracking-tight uppercase mb-6 sm:mb-8">
+          ENVIRONMENT SOCIAL <span className="text-[#BFA052]">GOVERNANCE</span>
         </h2>
         <div className="relative pl-6 md:pl-8 border-l-[3.5px] border-[#0C2C4D]">
           <div className="font-poppins text-slate-700 text-base sm:text-lg md:text-xl lg:text-[21px] font-medium leading-[1.75] max-w-6xl space-y-3">

@@ -3,7 +3,7 @@ import { EcosystemNode } from "./types";
 export const ECOSYSTEM_NODES: EcosystemNode[] = [
   {
     id: 1,
-    title: "Title Due Diligence and Ownership Verification",
+    title: "Title Due Diligence & Ownership Verification",
     shortTitle: "Title Due Diligence",
     tagline: "Ownership Authentication & Historic Verification",
     description: "Ownership verification and legal title review.",
@@ -26,7 +26,7 @@ export const ECOSYSTEM_NODES: EcosystemNode[] = [
   },
   {
     id: 2,
-    title: "Encumbrance Checks, Easement Mapping, and Litigation History Review",
+    title: "Encumbrance, Easement, & Litigation Checks",
     shortTitle: "Encumbrance Checks",
     tagline: "Lien Clearance & Access Audits",
     description: "Easement mapping and litigation history review.",
@@ -49,7 +49,7 @@ export const ECOSYSTEM_NODES: EcosystemNode[] = [
   },
   {
     id: 3,
-    title: "Market Analysis and Opportunity Identification",
+    title: "Market Analysis & Opportunity Identification",
     shortTitle: "Market Analysis",
     tagline: "Dynamic Yield Optimization & Heatmaps",
     description: "Opportunity identification.",
@@ -72,8 +72,8 @@ export const ECOSYSTEM_NODES: EcosystemNode[] = [
   },
   {
     id: 4,
-    title: "Parcel Aggregation and Multi-owner Negotiations",
-    shortTitle: "Parcel Aggregation",
+    title: "Land Aggregation & Stakeholder Negotiations",
+    shortTitle: "Land Aggregation",
     tagline: "Strategic Assemblage & Multi-Owner Tactics",
     description: "Multi-owner negotiations.",
     specifications: [
@@ -95,7 +95,7 @@ export const ECOSYSTEM_NODES: EcosystemNode[] = [
   },
   {
     id: 5,
-    title: "Infrastructure and Connectivity Feasibility Assessment",
+    title: "Infrastructure and Connectivity Assessment",
     shortTitle: "Infrastructure Feasibility",
     tagline: "Civil Utilities & Network Routing",
     description: "Feasibility assessment.",
@@ -118,7 +118,7 @@ export const ECOSYSTEM_NODES: EcosystemNode[] = [
   },
   {
     id: 6,
-    title: "Zoning Verification and FSI Utilization Analysis",
+    title: "Zoning Verification and FSI Utilisation Analysis",
     shortTitle: "Zoning & FSI Analysis",
     tagline: "Density Engineering & Height Envelopes",
     description: "FSI utilization analysis.",
@@ -141,7 +141,7 @@ export const ECOSYSTEM_NODES: EcosystemNode[] = [
   },
   {
     id: 7,
-    title: "Regulatory Pathway Mapping and Approval Timeline Forecasting",
+    title: "Regulatory Mapping & Timeline Forecasting",
     shortTitle: "Regulatory Approvals",
     tagline: "Municipal Masterplan Clearances",
     description: "Approval timeline forecasting.",
@@ -164,7 +164,7 @@ export const ECOSYSTEM_NODES: EcosystemNode[] = [
   },
   {
     id: 8,
-    title: "Acquisition Structuring Aligned to Your Development Objective",
+    title: "Aligning Acquisition with Your Development Goals",
     shortTitle: "Acquisition Structuring",
     tagline: "Tax-Optimized Special Purpose Vehicles",
     description: "Aligned to your development objective.",

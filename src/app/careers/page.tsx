@@ -181,8 +181,8 @@ export const LEFT_BENEFITS: BenefitItem[] = [
 export const RIGHT_BENEFITS: BenefitItem[] = [
   {
     id: "04",
-    title: "Career Growth and Development",
-    description: "Access structured learning, mentorship, and clear paths for professional progression.",
+    title: "Professional Growth & Development",
+    description: "Access structured learning, mentorship, and clear paths for career progression.",
     icon: GrowthChartIcon,
     ringRadius: 44,  // Layer 6: Center Golden Bullseye Core (Right Top!)
     ringStrokeWidth: 88,
@@ -289,16 +289,10 @@ export default function CareersPage() {
             className="font-poppins text-white text-3xl xs:text-4xl md:text-5xl lg:text-6xl font-bold tracking-[0.05em] leading-[1.25] max-w-5xl space-y-2 md:space-y-3"
           >
             <motion.span variants={itemVariants} className="block font-tibere">
-              Be part of something
+              With us, growth isn&apos;t just a <span className="text-brand-gold">goal</span>.
             </motion.span>
             <motion.span variants={itemVariants} className="block font-tibere">
-              that's constantly <span className="text-brand-gold">evolving</span>,
-            </motion.span>
-            <motion.span variants={itemVariants} className="block font-tibere">
-              where growth isn't just a <span className="text-brand-gold">goal</span>,
-            </motion.span>
-            <motion.span variants={itemVariants} className="block font-tibere">
-              it's the <span className="text-brand-gold">culture</span>
+              It&apos;s a <span className="text-brand-gold">given</span>.
             </motion.span>
           </motion.div>
         </div>
@@ -336,7 +330,7 @@ export default function CareersPage() {
               {/* Title rendered strictly on ONE single line matching The Five Pillars of Execution style */}
               <h2 className="font-tibere text-brand-navy text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-[0.95] tracking-tight uppercase whitespace-nowrap flex items-center justify-center gap-2 sm:gap-3.5">
                 <span className="text-[#0C2C4D]">WHY </span>{' '}
-                <span className="text-brand-gold italic">JOIN US</span>
+                <span className="text-brand-gold">JOIN US</span>
               </h2>
 
               {/* Right Gold Arrow */}
@@ -355,7 +349,7 @@ export default function CareersPage() {
 
             {/* Intro Paragraph (Enlarged font size + high legibility) */}
             <p className="font-poppins text-[17px] sm:text-[19px] md:text-[20px] text-slate-800 font-normal leading-[1.85] max-w-5xl">
-              Working at Conservve Infra Solutionss means finding a place where your commitment is matched by the culture around you. We move fast, we hold ourselves to high standards. We move with speed and purpose, holding ourselves to high standards in everything we do. We seek people who take genuine ownership and care deeply about the outcomes they create. In return, we invest that same level of commitment and more back into the people who make it all possible. But while striving for excellence and driving results, your well-being is always a top priority because we know that sustainable performance comes from a team that is supported, balanced, and energized. If that's the kind of environment you've been looking for, you'll find it here.
+              At Conservve Infra Solutionss, we foster a culture of speed, purpose and high standards, where individuals are empowered to take ownership, make an impact and grow. We believe in investing in our people as much as they invest in their work, prioritising their well-being, development and empowerment to build a team that thrives and delivers excellence together.
             </p>
           </div>
 

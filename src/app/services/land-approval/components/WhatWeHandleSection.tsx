@@ -26,7 +26,7 @@ const LAND_DOCUMENTS: LandDocument[] = [
     num: "01",
     title: "Zone Change Permissions and Layout Sanction",
     subtitle: "Section 44, Town & Country Planning Act",
-    description: "Securing zone change permissions and layout sanction for smooth project initiation.",
+    description: "Obtaining official approval for zone change and layout.",
     fullText: "Pursuant to the powers conferred by the Town and Country Planning Act, the designated parcel is hereby certified for zone conversion. The master layout plan submitted has been audited and found compliant with municipal setback, density, and public utility ratios.",
     department: "Urban Development & Housing Department",
     date: "July 10, 2026",
@@ -39,7 +39,7 @@ const LAND_DOCUMENTS: LandDocument[] = [
     num: "02",
     title: "NA Orders and Land Use Conversion",
     subtitle: "Revenue Code Decree under Section 63",
-    description: "Converting agricultural land to non-agricultural status with official state decrees.",
+    description: "Official conversion of agricultural land to non-agricultural category.",
     fullText: "In accordance with the State Revenue Code, permission is hereby granted for the conversion of agricultural acreage (A-Class) to Non-Agricultural (NA) designation. Title deed authenticity has been verified and state taxes cleared.",
     department: "Directorate of Land Revenue & Records",
     date: "June 24, 2026",
@@ -52,7 +52,7 @@ const LAND_DOCUMENTS: LandDocument[] = [
     num: "03",
     title: "Fire, Safety, and allied NOC procurement",
     subtitle: "Fire & Emergency Services Code Compliance",
-    description: "Securing fire department clearance and related safety standard certificates.",
+    description: "Securing all mandatory safety certifications, including fire NOCs.",
     fullText: "The firefighting infrastructure, structural escape routes, dry riser systems, and dedicated water reservoirs detailed in the plan have been surveyed and found fully compliant with national safety regulations.",
     department: "State Fire & Emergency Services Command",
     date: "May 18, 2026",
@@ -65,7 +65,7 @@ const LAND_DOCUMENTS: LandDocument[] = [
     num: "04",
     title: "Development Permission and Building Plan Approval",
     subtitle: "Municipal Corporation Structural Clearance",
-    description: "Obtaining local municipal approvals and structural blueprint clearances.",
+    description: "Securing municipal nod for development and building plan.",
     fullText: "Sanction is hereby accorded for development under Section 342. Floor Space Index (FSI) calculations, building heights, and structural earthquake safety coefficients have been officially validated and stamped.",
     department: "Municipal Corporation Building Committee",
     date: "April 02, 2026",
@@ -78,7 +78,7 @@ const LAND_DOCUMENTS: LandDocument[] = [
     num: "05",
     title: "Liaison with civic bodies, planning authorities, and statutory agencies",
     subtitle: "Inter-Agency Public Infrastructure Alignment",
-    description: "Streamlining communications and handling disputes with government departments.",
+    description: "Liaising with authorities across the board to streamline communication and resolve disputes.",
     fullText: "This serves as official confirmation that utility easements for water supply, sewage disposal, high-tension power line clearances, and local municipal drainage lines have been coordinated and locked.",
     department: "Directorate of Statutory Liaisons",
     date: "March 15, 2026",
@@ -91,7 +91,7 @@ const LAND_DOCUMENTS: LandDocument[] = [
     num: "06",
     title: "Stage-wise completion & Occupancy Certificate",
     subtitle: "Final Structural Safety & Suitability Clearance",
-    description: "Obtaining stage certifications and the final sign-off for occupancy.",
+    description: "Obtaining certifications for stage-wise completion and occupancy.",
     fullText: "Upon inspection of the completed civil structure, it is certified that construction conforms in entirety to sanctioned building regulations. The premises are declared safe and approved for immediate occupancy.",
     department: "Civil Infrastructure Safety Directorate",
     date: "February 28, 2026",
@@ -102,28 +102,28 @@ const LAND_DOCUMENTS: LandDocument[] = [
   {
     id: "doc-7",
     num: "07",
-    title: "Policy tracking & regulatory compliance updates",
-    subtitle: "Zoning & Environmental Legislative Audit",
-    description: "Monitoring state zoning code amendments and environmental policy shifts.",
-    fullText: "A legal audit of active files has been completed against the newly revised State Master Plan. All proposed developments comply with revised wetland conservation margins and carbon offsetting statutes.",
-    department: "Office of Legislative Compliance",
-    date: "January 14, 2026",
-    signatureName: "",
-    stampColor: "gold",
-    iconType: "compliance"
-  },
-  {
-    id: "doc-8",
-    num: "08",
     title: "Environmental clearance and compliance management",
     subtitle: "Ecology & Pollution Control Board Authorization",
-    description: "Securing state/national pollution control board approvals.",
+    description: "Securing environmental clearance from state/national pollution control boards.",
     fullText: "Having evaluated the Environmental Impact Assessment (EIA) and proposed carbon mitigation measures, the department hereby clears the project for immediate setup, subject to periodic ecological audits.",
     department: "National Green Tribunal Directorate",
     date: "December 05, 2025",
     signatureName: "",
     stampColor: "gold",
     iconType: "ecology"
+  },
+  {
+    id: "doc-8",
+    num: "08",
+    title: "Policy tracking & regulatory compliance updates",
+    subtitle: "Zoning & Environmental Legislative Audit",
+    description: "Tracking shifts in state zoning codes and environmental policies.",
+    fullText: "A legal audit of active files has been completed against the newly revised State Master Plan. All proposed developments comply with revised wetland conservation margins and carbon offsetting statutes.",
+    department: "Office of Legislative Compliance",
+    date: "January 14, 2026",
+    signatureName: "",
+    stampColor: "gold",
+    iconType: "compliance"
   }
 ];
 
@@ -223,7 +223,7 @@ export default function WhatWeHandleSection() {
           {/* Title */}
           <div className="shrink-0">
             <h2 className="font-tibere font-bold text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-[#0C2C4D] tracking-tight leading-[0.95] uppercase whitespace-nowrap">
-              WHAT <span className="text-[#BFA052] italic">WE &nbsp;HANDLE</span>
+              WHAT <span className="text-[#BFA052]">WE &nbsp;HANDLE</span>
             </h2>
           </div>
 
@@ -352,7 +352,7 @@ export default function WhatWeHandleSection() {
                               <h3 className="font-tibere font-black text-4xl sm:text-5xl lg:text-[44px] text-[#0C2C4D] uppercase leading-[1.02]">
                                 <span className="tracking-[0.14em] inline-block">CONTRACT</span>
                                 <br />
-                                <span className="text-[#BFA052] italic font-serif tracking-normal">AGREEMENT</span>
+                                <span className="text-[#BFA052] font-serif tracking-normal">AGREEMENT</span>
                               </h3>
                             </div>
 

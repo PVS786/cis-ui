@@ -9,7 +9,7 @@ import KeyBenefitsSection from './components/KeyBenefitsSection';
 
 const HERO_CONTENT = {
   backgroundImage: "/Land_Approval_Banner.png",
-  title: "Clearing the path before the first brick is laid",
+  title: "We forge the path before you lay the first brick.",
 };
 
 export default function LandApprovalPage() {
@@ -90,10 +90,10 @@ export default function LandApprovalPage() {
             className="font-poppins text-white text-3xl xs:text-4xl md:text-5xl lg:text-6xl font-bold tracking-[0.05em] leading-[1.25] max-w-5xl space-y-2 md:space-y-3 text-left"
           >
             <motion.span variants={itemVariants} className="block font-tibere text-white">
-              Clearing the path before
+              We forge the path before
             </motion.span>
             <motion.span variants={itemVariants} className="block font-tibere text-white">
-              the <span className="text-[#BFA052]">first brick</span> is laid
+              you lay the <span className="text-[#BFA052]">first brick</span>.
             </motion.span>
           </motion.div>
         </div>

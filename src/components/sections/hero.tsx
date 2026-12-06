@@ -47,7 +47,7 @@ export function Hero() {
           >
             Building <br />
             Global <br />
-            <span className="text-brand-gold italic">Legacy</span>
+            <span className="text-brand-gold">Legacy</span>
           </motion.h1>
 
           {/* Enterprise Pill READ MORE Button linking to About Us */}

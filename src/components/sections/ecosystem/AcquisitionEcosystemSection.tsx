@@ -39,7 +39,7 @@ export default function AcquisitionEcosystemSection() {
           {/* Title */}
           <div className="shrink-0">
             <h2 className="font-tibere font-bold text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-[#0C2C4D] tracking-tight leading-[0.95] uppercase whitespace-nowrap">
-              WHAT <span className="text-[#BFA052] italic">WE &nbsp;HANDLE</span>
+              WHAT <span className="text-[#BFA052]">WE &nbsp;HANDLE</span>
             </h2>
           </div>
 
@@ -48,7 +48,7 @@ export default function AcquisitionEcosystemSection() {
             <div className="absolute left-0 top-0 bottom-0 w-[3px] bg-[#0C2C4D]" />
             <div className="pl-6 md:pl-8 py-1 max-w-2xl">
               <p className="font-poppins font-normal text-base sm:text-lg md:text-xl text-slate-600 leading-relaxed">
-                Acquisition done right means <span className="text-[#BFA052] font-bold">no step is skipped</span> and <span className="text-[#BFA052] font-bold">no risk is overlooked</span>. Here is what we cover.
+                At Conservve, we believe only land has boundaries. <span className="text-[#BFA052] font-bold">Dreams don&apos;t.</span>
               </p>
             </div>
           </div>

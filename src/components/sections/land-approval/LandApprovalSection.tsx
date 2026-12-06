@@ -6,10 +6,9 @@ import ArchitecturalLines from './ArchitecturalLines';
 import GeometricEmblem from './GeometricEmblem';
 
 const INTRO_PARAGRAPHS = [
-  "Land acquisition is a layered process, and every layer carries risk if not handled with precision. Every successful development starts long before construction, it starts with the land. Choosing the right location, understanding its potential, and navigating the regulatory landscape are critical steps that define the outcome of your project.",
-  "We guide you through every stage of acquisition, from market analysis and opportunity evaluation to title searches, encumbrance checks, ownership verification, and flagging easements, restrictions, or litigation histories, so you walk away with clean, uncontested assets. Because development viability is shaped as much by what surrounds a parcel as by the parcel itself, we assess infrastructure connectivity, road access, drainage, utilities, and water availability with the same rigour we apply to the land. Where rezoning, change of land use, or planning authority approvals are required, we map the full regulatory pathway upfront, covering timelines, environmental clearances, compliance requirements, and stakeholder engagements that directly affect your project schedule and capital planning. We then align your acquisition strategy with your end objective, whether that means maximizing FSI utilization, securing land at pre-approval value, structuring phased acquisitions, or accelerating time-to-market.",
-  "Whether you are a developer sourcing your next project site, an investor building a land portfolio, an aggregator consolidating parcels for large-scale development, or a buyer entering the market for the first time, the fundamentals remain the same. Location must align with intent, due diligence must be exhaustive, and approvals must be secured before capital is committed. What changes is the scale, the strategy, and the specific criteria that define success for your position. That is precisely where our process adapts to you. Every engagement is built around your goals, backed by data, and executed with the rigour that land decisions demand. Nothing is left to assumption.",
-  "You don't just get a list of options, you get thoroughly vetted opportunities, clear recommendations, and actionable insights. Every step is designed to minimize risk, streamline approvals, and secure land that supports your project."
+  "Land acquisition is a layered process where every detail carries risk. Every successful development starts long before construction—by choosing the right location, evaluating its true potential, and navigating the regulatory landscape with precision.",
+  "We manage the entire acquisition lifecycle, from market analysis and site selection to exhaustive title searches, encumbrance checks, and litigation screening, so you secure clean, uncontested assets. Alongside assessing road access, utilities, drainage, and water availability, we map the complete regulatory pathway upfront—covering rezoning, land-use conversion, and environmental clearances—and align every strategy to maximize FSI utilization or accelerate time-to-market.",
+  "Whether you are a developer sourcing a project site, an investor building a portfolio, or an aggregator consolidating parcels, our data-backed process adapts to your scale and strategy. Nothing is left to assumption—you receive thoroughly vetted opportunities, clear recommendations, and actionable insights built to minimize risk and protect your capital."
 ];
 
 const CONCLUSION_TITLE = "The right start doesn't happen by chance.";
@@ -62,32 +61,67 @@ export default function LandApprovalSection() {
         {/* Content Card & 3D Block Carousel Row */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           
-          {/* LEFT COLUMN: Paragraph Content Card */}
-          <div className="lg:col-span-7 relative group">
-            
-            {/* Overlapping background architectural frames */}
-            <div className="absolute -inset-3 border border-[#BFA052]/10 -z-10 rounded-xl" />
-            <div className="absolute -inset-1.5 border border-brand-navy/5 -z-10 rounded-xl rotate-1" />
-            
-            {/* Soft White Floating Card styled with Editorial Theme precise shadow and border */}
-            <div className="bg-white/95 backdrop-blur-sm p-6 md:p-8 lg:p-10 rounded-2xl shadow-md border-l-4 border-[#BFA052] relative overflow-hidden">
+          {/* LEFT COLUMN: Paragraph Content Card + Conclusion Callout */}
+          <div className="lg:col-span-7 flex flex-col">
+            <div className="relative group">
+              {/* Overlapping background architectural frames */}
+              <div className="absolute -inset-3 border border-[#BFA052]/10 -z-10 rounded-xl" />
+              <div className="absolute -inset-1.5 border border-brand-navy/5 -z-10 rounded-xl rotate-1" />
               
-              {/* Detailed Paragraphs formatted with Poppins font */}
-              <div className="font-poppins text-slate-800 text-sm sm:text-base md:text-[15px] leading-[1.85] space-y-4 font-normal text-justify">
-                {INTRO_PARAGRAPHS.map((para, idx) => (
-                  <p key={idx}>{para}</p>
-                ))}
-              </div>
+              {/* Soft White Floating Card styled with Editorial Theme precise shadow and border */}
+              <div className="bg-white/95 backdrop-blur-sm p-6 md:p-8 lg:p-9 rounded-2xl shadow-md border-l-4 border-[#BFA052] relative overflow-hidden">
+                
+                {/* Detailed Paragraphs formatted with Poppins font */}
+                <div className="font-poppins text-slate-800 text-sm sm:text-base md:text-[15px] leading-[1.8] space-y-4 font-normal text-justify">
+                  {INTRO_PARAGRAPHS.map((para, idx) => (
+                    <p key={idx}>{para}</p>
+                  ))}
+                </div>
 
+              </div>
             </div>
 
+            {/* NAVY BLUE BOX (Positioned Directly Below Content Card on Left Side for Balanced Two-Column Height) */}
+            <div className="mt-6 relative z-20 w-full">
+              <div className="bg-brand-navy text-white p-5 md:p-6 rounded-2xl border border-[#BFA052]/30 relative overflow-hidden group shadow-lg">
+                
+                {/* Subtly animated decorative lines inside navy card */}
+                <div className="absolute inset-0 pointer-events-none overflow-hidden opacity-5">
+                  <svg className="w-full h-full text-white" viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="40" fill="none" stroke="currentColor" strokeWidth="0.5" />
+                    <line x1="0" y1="0" x2="100" y2="100" stroke="currentColor" strokeWidth="0.5" />
+                  </svg>
+                </div>
+
+                {/* Card Content Grid */}
+                <div className="flex flex-col sm:flex-row gap-4 sm:gap-5 items-start sm:items-center">
+                  
+                  {/* Custom SVG Geometric Circle Emblem */}
+                  <div className="flex-shrink-0 transition-transform duration-500 group-hover:rotate-12">
+                    <GeometricEmblem className="w-12 h-12 md:w-14 md:h-14 text-[#BFA052]" />
+                  </div>
+
+                  {/* Text Side */}
+                  <div className="space-y-1">
+                    <h3 className="font-tibere text-base md:text-lg text-[#BFA052] tracking-wide leading-snug font-medium">
+                      {CONCLUSION_TITLE}
+                    </h3>
+                    <p className="font-poppins text-white/85 text-xs md:text-sm leading-relaxed text-justify font-normal">
+                      {CONCLUSION_PARAGRAPH}
+                    </p>
+                  </div>
+
+                </div>
+
+              </div>
+            </div>
           </div>
 
-          {/* RIGHT COLUMN: 3D Solid Metallic Block & Navy Blue Box Below Image (Vertically Centered) */}
+          {/* RIGHT COLUMN: 3D Solid Metallic Block (Vertically Centered, Portrait 2:3 Aspect Ratio) */}
           <div className="lg:col-span-5 flex flex-col items-center justify-center w-full my-auto">
             
             {/* 3D Rectangle Metallic Block Container */}
-            <div className="relative w-full max-w-[450px] xl:max-w-[480px] mx-auto lg:ml-auto lg:mr-0 px-2 sm:px-0">
+            <div className="relative w-full max-w-[380px] xl:max-w-[400px] mx-auto lg:ml-auto lg:mr-0 px-2 sm:px-0">
               
               {/* 3D Solid Metallic Extruded Side Wall & Bottom Slab */}
               <div 
@@ -98,7 +132,7 @@ export default function LandApprovalSection() {
               <div className="relative p-[2.5px] rounded-[2.2rem] bg-gradient-to-br from-[#FFF3CA] via-[#D4AF37] via-[#AA8820] to-[#5C4505] shadow-lg z-10">
                 
                 {/* Metallic Inner Surface */}
-                <div className="relative w-full h-[480px] sm:h-[520px] md:h-[570px] lg:h-[610px] xl:h-[640px] bg-[#0C2C4D] rounded-[2.05rem] overflow-hidden">
+                <div className="relative w-full h-[460px] sm:h-[500px] md:h-[520px] lg:h-[540px] xl:h-[560px] bg-[#0C2C4D] rounded-[2.05rem] overflow-hidden">
                   
                   {/* Full-bleed crossfade image stack */}
                   {CAROUSEL_IMAGES.map((img, idx) => (
@@ -123,41 +157,6 @@ export default function LandApprovalSection() {
 
               </div>
 
-            </div>
-
-            {/* NAVY BLUE BOX (Positioned Directly Below Image on Right Side) */}
-            <div className="mt-7 relative z-20 w-full max-w-[450px] xl:max-w-[480px] lg:ml-auto lg:mr-0">
-              <div className="bg-brand-navy text-white p-5 md:p-6 rounded-2xl border border-[#BFA052]/30 relative overflow-hidden group shadow-lg">
-                
-                {/* Subtly animated decorative lines inside navy card */}
-                <div className="absolute inset-0 pointer-events-none overflow-hidden opacity-5">
-                  <svg className="w-full h-full text-white" viewBox="0 0 100 100">
-                    <circle cx="50" cy="50" r="40" fill="none" stroke="currentColor" strokeWidth="0.5" />
-                    <line x1="0" y1="0" x2="100" y2="100" stroke="currentColor" strokeWidth="0.5" />
-                  </svg>
-                </div>
-
-                {/* Card Content Grid */}
-                <div className="flex flex-col sm:flex-row gap-4 sm:gap-5 items-start sm:items-center">
-                  
-                  {/* Custom SVG Geometric Circle Emblem */}
-                  <div className="flex-shrink-0 transition-transform duration-500 group-hover:rotate-12">
-                    <GeometricEmblem className="w-12 h-12 md:w-14 md:h-14 text-[#BFA052]" />
-                  </div>
-
-                  {/* Text Side */}
-                  <div className="space-y-1">
-                    <h3 className="font-tibere italic text-base md:text-lg text-[#BFA052] tracking-wide leading-snug font-medium">
-                      {CONCLUSION_TITLE}
-                    </h3>
-                    <p className="font-poppins text-white/85 text-xs md:text-sm leading-relaxed text-justify font-normal">
-                      {CONCLUSION_PARAGRAPH}
-                    </p>
-                  </div>
-
-                </div>
-
-              </div>
             </div>
 
           </div>

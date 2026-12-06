@@ -105,9 +105,8 @@ export function LandOpportunitySection() {
                 viewport={{ once: true }}
                 className="font-poppins font-medium"
               >
-                Land development is full of promise and full of obstacles nobody warns you about. The right land is hard to find.
-                Approvals take longer than they should. And somewhere between the opportunity and the outcome,
-                things get complicated in ways that cost you time, money, and momentum.
+                Land development is full of promise and full of obstacles nobody warns you about. It&apos;s hard to find the right land, harder to obtain the mandatory approvals.
+                Somewhere between the opportunity and the outcome, the process can get complicated in ways that cost you time, money, and momentum.
               </motion.p>
 
               {/* Highlight Box */}
@@ -148,8 +147,8 @@ export function LandOpportunitySection() {
               className="mt-10 pt-8 border-t-2 border-brand-navy"
             >
               <h4 className="text-xl md:text-2xl font-tibere font-bold text-brand-navy leading-snug tracking-tight">
-                Your project deserves to move.<br />
-                <span className="text-brand-gold">Let&apos;s move it together.</span>
+                Your project needs to move and progress faster.<br />
+                <span className="text-brand-gold">Let&apos;s drive it forward together.</span>
               </h4>
             </motion.div>
           </div>
