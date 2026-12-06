@@ -647,7 +647,7 @@ export default function ContactPage() {
                   {/* Section Title */}
                   <div>
                     <h3 className="font-tibere text-brand-navy text-4xl md:text-5xl lg:text-6xl font-bold leading-[0.95] tracking-tight uppercase mb-2">
-                      Office <span className="text-brand-gold italic">Location</span>
+                      Office <span className="text-brand-gold">Location</span>
                     </h3>
                     {/* Stylized divider with dynamic width animation (matches 3 images) */}
                     <div className="flex items-center w-24 h-1.5 mt-3">

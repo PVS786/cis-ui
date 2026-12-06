@@ -35,7 +35,7 @@ export function IntegratedSolutionsSection() {
           <div className="max-w-3xl shrink-0">
             <h2 className="font-tibere text-brand-navy font-bold text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-[0.95] tracking-tight uppercase whitespace-nowrap">
               Integrated Land <br />
-              <span className="text-[#BFA052] italic">Solutions</span>
+              <span className="text-[#BFA052]">Solutions</span>
             </h2>
           </div>
           {/* Divider and Paragraph Column */}
@@ -57,7 +57,7 @@ export function IntegratedSolutionsSection() {
                 viewport={{ once: true }}
                 className="text-xl text-brand-navy font-gotham font-medium leading-relaxed"
               >
-                Two things define every successful development, the right land, and a clear path to build on it.
+                Two things define every successful development, the right land, and a compliant path to build on it.
                 <br />
                 <span className="text-[#BFA052] font-medium">This is how we make that real.</span>
               </motion.p>

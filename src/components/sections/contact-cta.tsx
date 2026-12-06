@@ -10,7 +10,7 @@ export function ContactCTA() {
             <div className="w-12 h-1 bg-brand-gold mb-10" />
             <h2 className="text-6xl md:text-7xl mb-10 leading-[0.9] tracking-tighter">
               Ready to Build<br /> 
-              Your <span className="text-brand-gold italic">Legacy?</span>
+              Your <span className="text-brand-gold">Legacy?</span>
             </h2>
             <p className="text-gray-400 mb-12 max-w-lg leading-relaxed font-normal text-lg">
               Contact our strategic planning team to discuss your next breakthrough infrastructure or tech project.

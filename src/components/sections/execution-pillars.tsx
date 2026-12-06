@@ -6,11 +6,11 @@ import Image from 'next/image';
 export function ExecutionPillars() {
   const pillars = [
     {
-      title: "Land Identification & Acquisition",
+      title: "Diverse Team Expertise",
       img: "/Land Identification & Acquisition - 5_pillar.png"
     },
     {
-      title: "Statutory Approvals & Compliance",
+      title: "Tech Driven Land Intelligence",
       img: "/Statutory Approvals & Compliance - 5_pillar.jpg"
     },
     {
@@ -22,7 +22,7 @@ export function ExecutionPillars() {
       img: "/Transparent Transactions - 5_pillar.jpg"
     },
     {
-      title: "Fast & Efficient Execution",
+      title: "Speed as a Mindset",
       img: "/Fast & Efficient Execution - 5_pillar_v3.png"
     }
   ];
@@ -39,7 +39,7 @@ export function ExecutionPillars() {
             <div className="max-w-3xl shrink-0">
               <h2 className="font-tibere text-brand-navy font-bold text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-[0.95] tracking-tight uppercase whitespace-nowrap">
                 The Five Pillars <br />
-                Of <span className="text-[#BFA052] italic">Execution</span>
+                Of <span className="text-[#BFA052]">Execution</span>
               </h2>
             </div>
             {/* Divider and Paragraph Column */}

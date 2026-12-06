@@ -26,7 +26,7 @@ export default function AcquisitionChallengesSection() {
           {/* Title */}
           <div className="shrink-0">
             <h2 className="font-tibere text-brand-navy text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-[0.95] tracking-tight uppercase whitespace-nowrap">
-              CHALLENGES &nbsp;WE &nbsp;<span className="text-[#BFA052] italic">SOLVE</span>
+              CHALLENGES &nbsp;WE &nbsp;<span className="text-[#BFA052]">SOLVE</span>
             </h2>
           </div>
 
@@ -35,7 +35,7 @@ export default function AcquisitionChallengesSection() {
             <div className="absolute left-0 top-0 bottom-0 w-[3px] bg-[#0C2C4D]" />
             <div className="pl-6 md:pl-8 py-1 max-w-2xl">
               <p className="font-poppins font-normal text-base sm:text-lg md:text-xl text-slate-600 leading-relaxed">
-                Every piece of land carries potential, but identifying the right one, at the right value, with the right future, is where most fail. That’s where we step in, removing uncertainty and replacing it with clarity and confidence.
+                Every piece of land carries potential, but identifying the right one, at the right value, with the right future, is where most fail. That’s where we step in.
               </p>
             </div>
           </div>
