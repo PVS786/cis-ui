@@ -82,7 +82,7 @@ const pillars: Pillar[] = [
     roman: '05',
     title: 'End-to-End Development Capability',
     titleLines: ['End-to-End Development', 'Capability'],
-    description: 'From land acquisition to final construction, we deliver fully integrated project execution through our associate company, Conservve Buildcon.',
+    description: 'From land acquisition to delivering the completed project, we bring end-to-end execution capabilities under one umbrella.',
     iconName: 'Layers',
     left: '7.3%',
     top: '48.7%'
@@ -238,7 +238,7 @@ export function WhyPartnerSection() {
           <div className="space-y-4 animate-fade-in">
             {/* Main Heading */}
             <h2 className="font-tibere text-brand-navy font-bold text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-[0.95] tracking-tight uppercase whitespace-nowrap mb-0">
-              Why Partner <span className="text-[#BFA052] italic">With Us</span>
+              Why Partner <span className="text-[#BFA052]">With Us</span>
             </h2>
 
             {/* Introductory Paragraph */}

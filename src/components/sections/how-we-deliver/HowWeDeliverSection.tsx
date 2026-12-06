@@ -122,12 +122,7 @@ const steps: Step[] = [
   {
     id: 7,
     title: 'Complete Project Execution',
-    desc: (
-      <>
-        Beyond acquisition and approvals, we deliver turnkey commercial projects<br />
-        via <span className="font-bold text-[#BFA052] whitespace-nowrap">Conservve Buildcon</span>, from land to construction.
-      </>
-    ),
+    desc: 'From land identification and approvals to turnkey construction, we provide an integrated approach to project development.',
     imagePath: '/how_we_deliver/HWD_Section_7.png',
     imgW: 2390, imgH: 1792,
     cropX1: 74, cropX2: 2360, cropY1: 88, cropY2: 1706,
@@ -316,7 +311,7 @@ export function HowWeDeliverSection() {
             className="max-w-4xl xl:max-w-5xl text-center z-10 mx-auto"
           >
             <h2 className="font-tibere text-brand-navy font-bold text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-[0.95] tracking-tight uppercase whitespace-nowrap mb-6">
-              HOW <span className="text-[#BFA052] italic">WE &nbsp;DELIVER</span>
+              HOW <span className="text-[#BFA052]">WE &nbsp;DELIVER</span>
             </h2>
             <div className="text-xl text-brand-navy font-gotham font-medium leading-relaxed">
               A complete <span className="text-[#BFA052]">lifecycle</span> from strategic land aggregation to project execution.

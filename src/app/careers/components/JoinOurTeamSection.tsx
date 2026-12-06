@@ -674,7 +674,7 @@ export default function JoinOurTeamSection() {
 
           <div className="relative">
             <h2 className="font-tibere text-[#0C2C4D] font-bold text-3xl sm:text-4xl md:text-4xl lg:text-5xl xl:text-6xl tracking-tight leading-[0.95] uppercase whitespace-nowrap">
-              JOIN <span className="text-brand-gold italic">OUR TEAM</span>
+              JOIN <span className="text-brand-gold">OUR TEAM</span>
             </h2>
 
             {/* Gold line + square indicator */}

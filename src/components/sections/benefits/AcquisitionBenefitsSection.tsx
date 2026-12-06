@@ -135,7 +135,7 @@ export default function AcquisitionBenefitsSection() {
           {/* Title */}
           <div className="shrink-0">
             <h2 className="font-tibere text-brand-navy text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-[0.95] tracking-tight uppercase whitespace-nowrap">
-              KEY <span className="text-[#BFA052] italic">BENEFITS</span>
+              KEY <span className="text-[#BFA052]">BENEFITS</span>
             </h2>
           </div>
 

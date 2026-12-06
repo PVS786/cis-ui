@@ -24,9 +24,10 @@ const LEADERS = [
     image: "/leadership/kiran.png",
     imagePosition: "object-top",
     bio: [
-      "Mr. Kiran Shetty is a seasoned infrastructure development leader with over three decades of experience, including significant contributions to real estate. He holds a Bachelor's degree in Civil Engineering from Veermata Jijabai Technological Institute (VJTI), Mumbai, and an Executive MBA from Narsee Monjee Institute of Management Studies (NMIMS). He has independently led an EPC firm with pan-India presence, specializing in industrial and warehousing infrastructure and land acquisition and statutory approvals. His balanced leadership style, strategic thinking, and governance-led mindset bring immense value to Conservve's journey.",
-      "Mr. Shetty also serves as a key member of the Infrastructure Advisory Committee at IIM Mumbai, actively shaping the future of campus development. His deep ties to community initiatives, ranging from educational infrastructure to environment and housing, reinforce his commitment to CSR and nation-building.",
-      "Mr. Shetty is deeply committed to social responsibility, with key initiatives including the Maitree Tree Plantation for environmental sustainability and the Disha Scholarship Program supporting underprivileged students. He has also played a pivotal role in developing educational infrastructure for Bunts Sangha's International School. These efforts reflect his belief in building not just infrastructure, but a better, more inclusive society."
+      "With over a decade of experience in real estate, land acquisition and statutory approvals, Mr. Kiran Shetty brings a wealth of industry expertise and strategic guidance to Conservve Infra Solutionss, led by Mr. Aditya Shetty.",
+      "Throughout Mr. Kiran Shetty's career, he has played an instrumental role in successfully closing land acquisition transactions across Malur, Faruk Nagar, JNPT, Chakan, Dankuni and Bangalore KIADB. His contribution extended beyond acquisitions to securing critical government and statutory approvals, including Environmental Clearances (EC), for these locations on behalf of his erstwhile organisation.",
+      "While Conservve Buildcon was instrumental in developing several of these industrial parks, Mr. Kiran Shetty was closely involved in establishing their land acquisition and statutory approval foundations. Several of these developments were subsequently acquired by Blackstone, one of the world's leading institutional investment firms.",
+      "The combined experience, industry knowledge and leadership of Mr. Kiran Shetty and Mr. Aditya Shetty strengthen Conservve Infra Solutionss' capabilities to facilitate and execute complex land acquisition and statutory approval assignments across India."
     ],
   },
   {
@@ -364,8 +365,8 @@ export default function LeadershipPage() {
                   transition={{ duration: 0.8 }}
                   className="text-3xl sm:text-4xl md:text-5xl lg:text-[3.25rem] font-tibere text-brand-navy font-bold leading-[1.15] uppercase tracking-wide"
                 >
-                  Guided by <span className="text-brand-gold italic">Experience</span>,<br />
-                  Driven by <span className="text-brand-gold italic">Vision</span>
+                  Guided by <span className="text-brand-gold">Experience</span>,<br />
+                  Driven by <span className="text-brand-gold">Vision</span>
                 </motion.h2>
 
                 {/* Description Paragraph matching image2 style */}
